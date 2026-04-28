@@ -151,7 +151,10 @@
                                         <argument>--win-shortcut</argument>
                                         <argument>--win-menu</argument>
                                         <argument>--win-dir-chooser</argument>
+
+                                        <!--用户打开应用程序展示黑窗口日志，关闭黑窗口后程序自动退出-->
                                         <argument>--win-console</argument>
+
                                         <argument>--dest</argument>
                                         <argument>${project.build.directory}/installer</argument>
                                     </arguments>
